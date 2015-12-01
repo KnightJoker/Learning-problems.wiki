@@ -1,4 +1,4 @@
-#1、Nginx的安装
+###1、Nginx的安装
 这里的安装方法主要体现两种：
 
 1.直接使用yum命令进行安装，如：
@@ -64,10 +64,13 @@ server {
 # service nginx stop
 ```
 ######3.3其他nginx命令参数详解
+
 查看Nginx进程：
 `#ps -ef|grep nginx`
+
 查看Nginx的版本信息：
 	`#nginx –v/-V`
+
 Nginx 重载配置：
 ```
 	#./sbin/nginx -s reload
