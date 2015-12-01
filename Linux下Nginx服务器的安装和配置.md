@@ -35,7 +35,9 @@ server {
 ）
 #3、Nginx常用命令 
 3.1启动Nginx
-/# ./sbin/nginx
+```
+# ./sbin/nginx
+```
 [#] service nginx start
 3.2停止 Nginx
 [#] ./sbin/nginx -s stop/quit
