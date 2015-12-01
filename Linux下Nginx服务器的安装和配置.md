@@ -1,4 +1,4 @@
-1、Nginx的安装
+#1、Nginx的安装
 这里的安装方法主要体现两种：
 1.直接使用yum命令进行安装，如：#yum install nginx这样做的好处是方便快捷。
 2.从Nginx的官方网站上面下载稳定版本，再使用tar等命令进行解压，安装。采取第二种方法可以自由控制Nginx版本，安装路径等。
@@ -10,18 +10,18 @@
 nginx:	the configuration file	/usr/local/nginx/conf/nginx.conf syntax is ok
 nginx:	configuration file /usr/local/nginx/conf/nginx.conf test is successful
 至此，nginx的安装已成功完成。
-2、Nginx的配置 
+#2、Nginx的配置 
 2.1配置文件
 Nginx的主要配置文件是nginx.conf，位于安装目录下的nginx/conf文件夹里，这里有关Nginx配置问题，我们就主要对文件nginx.conf进行修改就可以了。
 2.2 详细配置
 #定义Nginx运行的用户和用户组
 user nobody nobody;
-#默认请求的设置
+###默认请求的设置
   location / { 
           root	 /root; #定义服务器的默认网站根目录位置
           index index.php index.html  index.htm;   #定义首页索引文件的名称
 }
-#web服务器设置
+###web服务器设置
 server {
         listen   80;     #监听80端口
        server_name  www.xx.com;   #定义使用www.xx.com访问
@@ -33,20 +33,20 @@ server {
 	#/etc/init.d/iptables stop
 	#/usr/sbin/setenforce 0
 ）
-3、Nginx常用命令 
+#3、Nginx常用命令 
 3.1启动Nginx
-# ./sbin/nginx
-# service nginx start
+/# ./sbin/nginx
+[#] service nginx start
 3.2停止 Nginx
-# ./sbin/nginx -s stop/quit
-# service nginx stop
+[#] ./sbin/nginx -s stop/quit
+[#] service nginx stop
 3.3其他nginx命令参数详解
 查看Nginx进程：
-#ps -ef|grep nginx
+[#]ps -ef|grep nginx
 查看Nginx的版本信息：
-	#nginx –v/-V
+	[#]nginx –v/-V
 Nginx 重载配置：
-	#./sbin/nginx -s reload
-	# service nginx reload
+	[#]./sbin/nginx -s reload
+	[#] service nginx reload
 
  
