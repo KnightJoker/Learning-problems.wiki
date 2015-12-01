@@ -1,5 +1,6 @@
 #1、Nginx的安装
 这里的安装方法主要体现两种：
+
 1.直接使用yum命令进行安装，如：
 ```
 #yum install nginx
