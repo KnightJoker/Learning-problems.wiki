@@ -9,7 +9,7 @@ git remote add upstream xxx
 * 获取upstream分支到本地
 git fetch upstream
 * 切换到master分支
-git cheakout master
+git checkout master
 * 同步到主分区
 git merge upstream/master
 
